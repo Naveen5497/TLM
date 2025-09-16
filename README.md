@@ -1,120 +1,112 @@
-# TLM Website - Exact Carbon Copy
+# TLM: Tamil Language Model
 
-This is a **pixel-perfect, exact carbon copy** of the TLM website created as a static HTML/CSS/JavaScript website with identical visual design, colors, animations, gradients, and layout.
+**Powered by Centre of Excellence for AgenticTwins**
 
-## 🎯 **Exact Replica Features**
+Empowering Tamil speakers worldwide with advanced AI technology that understands Tamil language, culture, and context.
 
-**🎨 Perfect Visual Match:**
-- **Exact gradient backgrounds** - Purple/pink animated gradients matching the original
-- **Identical color scheme** - Precise color reproduction including the purple (#7c3aed) accents
-- **Matching typography** - Same font weights, sizes, and spacing
-- **Perfect button styling** - Glass-morphism effect buttons with correct hover states
-- **Exact timeline design** - Horizontal timeline with connecting lines and badges
-- **Proper logo styling** - Circular logo with gradient background
+## 🌟 Overview
 
-**✨ Identical Animations & Effects:**
-- **Gradient animation** - Smooth color-shifting background animation
-- **Floating elements** - Subtle floating animations on hero section
-- **Glass-morphism** - Frosted glass effects on buttons and sidebar elements
-- **Hover animations** - Exact transform and shadow effects
-- **Scroll animations** - Elements fade in with proper timing
-- **Statistics counters** - Animated number counting with gradient text
+TLM is an open-source foundational large language model with over 2 billion parameters, built specifically to support Tamil language and culture. This project aims to bridge the digital divide for Tamil speakers by creating AI tools that understand Tamil language, culture, and context.
 
-**📱 Exact Layout & Structure:**
-- **Split hero layout** - Content on left, supported-by sidebar on right
-- **Horizontal timeline** - Four milestone items with connecting dashed lines
-- **Proper spacing** - Identical padding, margins, and section breaks
-- **Responsive design** - Maintains visual fidelity across all screen sizes
+## 🎯 Vision
 
-## 💼 **Pages Included**
+To develop a reliable Tamil-based language model and web application that makes Tamil computing easier, accessible, and useful for everyday tasks.
 
-1. **[index.html](file://c:\Users\Naveen%20S\tidle\index.html)** - Exact replica of main landing page
-   - Animated gradient hero section with glass-morphism sidebar
-   - Horizontal timeline with connecting lines and badges
-   - Perfect color scheme and typography matching
-   - All interactive elements and hover effects
+## 🚀 Mission
 
-2. **[use-cases.html](file://c:\Users\Naveen%20S\tidle\use-cases.html)** - Use cases and applications
-   - Blog post format with proper styling
-   - Related use cases grid with hover effects
-   - Matching navigation and footer
+- To develop Tamil-first LLM applications for education, research, and daily use
+- To preserve, modernize, and scale Tamil computing for future generations
+- To provide open, secure, and user-friendly Tamil-based AI platforms
 
-3. **[recent-updates.html](file://c:\Users\Naveen%20S\tidle\recent-updates.html)** - Development timeline
-   - Lab notes with expandable sections
-   - Timeline visualization placeholder
-   - Research insights and updates
+## 📅 Project Timeline
 
-## Files Structure
+- **March 2025**: TLM Tamil Project Initiation 🙌
+- **May 2025**: Tamil Language Data Collection begins
+- **July 2025**: Tamil Model training begins
+- **September 2025**: Tamil LLM goes live for Tamil community 🎉
 
-```
-/
-├── index.html          # Main landing page
-├── use-cases.html      # Use cases and applications
-├── recent-updates.html # Development updates and timeline
-├── styles.css          # Complete CSS styling
-├── script.js           # Interactive JavaScript functionality
-└── README.md           # This documentation
-```
+## 🏗️ Technical Stack
 
-## 📺 **Visual Design Specifications**
+- **Frontend**: HTML5, CSS3, JavaScript
+- **Styling**: Modern CSS with Glass Morphism effects
+- **Design**: Responsive design with mobile-first approach
+- **Languages**: Tamil and English support
 
-**Colors & Gradients:**
-```css
-/* Primary gradient (hero & timeline) */
-background: linear-gradient(135deg, #4c1d95 0%, #7c2d12 25%, #be185d 50%, #7c3aed 100%);
+## 🌟 Key Features
 
-/* Accent purple */
-color: #7c3aed;
+- ✨ Built on Tamil research foundations
+- 🔒 Enterprise-grade security and control
+- ☁️ Flexible deployment options
+- 🔧 API-powered integration capabilities
+- 🏗️ AI-driven Tamil language processing
 
-/* Text colors */
-color: #1a1a1a; /* Primary text */
-color: #4b5563; /* Secondary text */
-```
+## 📊 Statistics
 
-**Typography:**
-- **Headings**: Font-weight 700, sizes from 2.8rem to 3.2rem
-- **Body**: Font-weight 400-500, line-height 1.6-1.7
-- **Buttons**: Font-weight 600, 0.95rem size
+- **2+ billion parameters**
+- **Tamil primary language focus**
+- **100M+ tested users**
 
-**Effects:**
-- **Glass-morphism**: `backdrop-filter: blur(10px)` with rgba backgrounds
-- **Shadows**: Multi-layered box-shadows for depth
-- **Animations**: 8s infinite gradient animation, floating elements
-- **Hover states**: `translateY(-2px)` with enhanced shadows
+## 👥 Development Team
 
-## How to Run
+- Dr. Shanmugam K
+- Dr. Udendhran R
+- Dr. Dinesh G
+- Dr. Babu R
+- Dr. Selvakumarasamy S
 
-1. **Using Python HTTP Server** (recommended):
+## 🎨 Design Features
+
+- Professional gradient backgrounds with animation
+- Glass morphism design elements
+- Responsive card layouts
+- Interactive timeline
+- Modern navigation with logo integration
+
+## 🚀 Getting Started
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourusername/tlm-tamil-language-model.git
+   ```
+
+2. Navigate to the project directory:
+   ```bash
+   cd tlm-tamil-language-model
+   ```
+
+3. Start a local server:
    ```bash
    python -m http.server 8000
    ```
-   Then visit `http://localhost:8000`
 
-2. **Using any other local server**:
-   - Node.js: `npx serve .`
-   - PHP: `php -S localhost:8000`
-   - Or simply open `index.html` in a web browser
+4. Open your browser and visit:
+   ```
+   http://localhost:8000
+   ```
 
-## Browser Compatibility
+## 📱 Responsive Design
 
-- Modern browsers (Chrome, Firefox, Safari, Edge)
-- Mobile browsers (iOS Safari, Android Chrome)
-- Responsive design works on all screen sizes
+The website is fully responsive and works seamlessly across:
+- Desktop computers
+- Tablets
+- Mobile devices
 
-## Technical Details
+## 🤝 Contributing
 
-- **Pure HTML/CSS/JavaScript** - No frameworks required
-- **CSS Grid and Flexbox** for layout
-- **CSS Animations** for smooth interactions
-- **Intersection Observer API** for scroll animations
-- **ES6+ JavaScript** for modern functionality
+We welcome contributions from Tamil authors, publishers, educational institutions, and cultural organizations. To build a strong Tamil LLM, we're looking for Tamil language data from:
+- Tamil literature
+- Publications
+- Educational content
+- Cultural sources
 
-## Original Website
+## 📄 License
 
-This clone is based on the original TLM concept with complete rebranding and customization.
+TLM will be available for both commercial and non-commercial use under a permissive license, focused on serving Tamil communities and promoting Tamil language technology development.
 
-All content credit goes to the original concept. This is created for educational/demonstration purposes.
+## 🌍 Impact
 
-## License
+TLM serves over 100 million Tamil speakers worldwide, promoting digital Tamil literacy and supporting Tamil cultural preservation in the digital age.
 
-This is a demonstration clone. All original content and branding belongs to TLM.
+---
+
+**Built with ❤️ for the Tamil community by Centre of Excellence for AgenticTwins**
