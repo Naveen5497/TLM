@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recent Updates - TLM</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="Cintel logo.png" alt="Cintel Logo" class="nav-logo-img">
+                TLM
+            </a>
+            <div class="nav-menu">
+                <!-- Navigation menu cleaned up -->
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="header-simple">
+        <div class="container">
+            <h1>TLM: foundational LLM for a multilingual Europe</h1>
+        </div>
+    </header>
+
+    <!-- How TildeOpen is Built -->
+    <section class="how-built">
+        <div class="container">
+            <h2>How TLM is built</h2>
+            <p class="subtitle">A closer look at key moments, breakthroughs, and what's next.</p>
+            
+            <!-- Timeline SVG Placeholder -->
+            <div class="timeline-visual">
+                <div class="timeline-svg-placeholder">
+                    [Timeline Visualization - Key Development Milestones]
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notes from the Lab -->
+    <section class="lab-notes">
+        <div class="container">
+            <h2>Notes from the Lab 📋</h2>
+            <p class="subtitle">Behind-the-scenes commentary, insights, and updates from our research team on TildeOpen development.</p>
+            
+            <div class="notes-grid">
+                <div class="note">
+                    <div class="note-date">04.09.2025</div>
+                    <div class="note-content">
+                        <p>TLM is now live on Hugging Face! After a year of research and development on Europe's fastest supercomputers, our team has published TLM. It's ready for you to explore, experiment with, and build on.</p>
+                    </div>
+                </div>
+                
+                <div class="note">
+                    <div class="note-date">16.07.2025</div>
+                    <div class="note-content">
+                        <p>TLM is nearing the end of its development! After seeing 2 trillion tokens, the foundational model has been trained, and we're now moving on to fine-tuning and evaluation. Once ready, the fine-tuned models will be published on Hugging Face.</p>
+                    </div>
+                </div>
+                
+                <div class="note">
+                    <div class="note-date">09.06.2025</div>
+                    <div class="note-content">
+                        <p>We're proud to be among the first companies to test JUPITER, Europe's first exascale supercomputer! With 1.2 million GPU hours granted to us, we'll adapt TLM for real-world use – including multilingual enterprise search, context-aware assistants, and other secure AI tools.</p>
+                    </div>
+                </div>
+                
+                <div class="note collapsible">
+                    <div class="note-header">
+                        <span class="show-older">Show older notes</span>
+                    </div>
+                    <div class="older-notes" style="display: none;">
+                        <div class="note">
+                            <div class="note-date">27.05.2025</div>
+                            <div class="note-content">
+                                <p>Great news! We've secured an additional 140,000 GPU hours on LUMI through EuroHPC JU. These resources will be used to instruction-tune the model as part of the FFplus-funded project, focusing on key multilingual tasks such as translation, summarisation, and question answering.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="note">
+                            <div class="note-date">12.05.2025</div>
+                            <div class="note-content">
+                                <p>We are halfway there with the pretraining! Seeing one trillion tokens took longer than anticipated due to monkey patching bugfixes and waiting for GPU allocations.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="note">
+                            <div class="note-date">05.05.2025</div>
+                            <div class="note-content">
+                                <p>We've introduced a more efficient example‑packing strategy for supervised instruction tuning in EleutherAI's GPT‑Neox. Early profiling shows roughly 90% packing efficiency, keeping LUMI's GPUs almost as fully utilised as during pretraining. Another improvement is the multiturn instruction masking strategy, allowing the model to participate in lengthy multi-turn conversations.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="note">
+                            <div class="note-date">15.04.2025</div>
+                            <div class="note-content">
+                                <p>We've now completed roughly one-third of pretraining. Getting there meant hammering out a stack of quirks, bugs, and some truly artisan code in EleutherAI's GPT-Neox – plus a couple of our own blunders. However, this required only a single, very early restart, so almost no GPU time was lost!</p>
+                            </div>
+                        </div>
+                        
+                        <div class="note">
+                            <div class="note-date">15.03.2025</div>
+                            <div class="note-content">
+                                <p>We have finally started the long-awaited TildeOpen pretraining. Borrowing from Mark Twain: "Quitting smoking is the easiest thing in the world; I've done it thousands of times." Let's hope this run is not a false start and delivers the results we've been working towards for so long!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Image -->
+    <section class="research-image">
+        <div class="container">
+            <div class="image-placeholder">
+                [Research Lab Image - Team working on supercomputers]
+            </div>
+        </div>
+    </section>
+
+    <!-- TildeBench Section -->
+    <section class="tildebench">
+        <div class="container">
+            <h2>See how LLMs really perform</h2>
+            <p>Created by our researchers, TildeBench is a public leaderboard tracking how various LLMs handle tasks like machine translation, in-context question-answering, and grammar-sensitive text generation – all in languages that are often overlooked. It'll be updated with new tasks and models over time.</p>
+            <a href="https://tilde-nlp.github.io/index.html" class="btn btn-primary" target="_blank">Compare LLMs on TildeBench</a>
+        </div>
+    </section>
+
+    <!-- Build AI Section -->
+    <section class="build-ai">
+        <div class="container">
+            <h2>Build AI that speaks your language</h2>
+            <p>TLM gives you the foundation to create secure and sovereign AI. Explore the model now or talk to us about tailoring it to your needs.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 TLM. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
